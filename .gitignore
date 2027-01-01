@@ -28,10 +28,10 @@ packages/tla-ts/tests/conformance/.prove-benchmark.json
 packages/tla-ts/.scripts
 packages/tla-ts/.scripts-*
 
-packages/paper/study/out
-packages/paper/artifact/dist
 packages/conformance/.oracles
 packages/conformance/.results
 packages/conformance/.scripts
 .tear-failures
 packages/conformance/security/modules
+
+.turbo
