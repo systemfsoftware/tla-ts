@@ -1,34 +1,22 @@
 {
-  "name": "@tla-ts/monorepo",
+  "name": "effect-tla",
+  "version": "0.0.0",
   "private": true,
-  "workspaces": [
-    "packages/*"
-  ],
-  "type": "module",
+  "packageManager": "pnpm@12.9.0",
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
   "scripts": {
-    "dev": "vp run @tla-ts/website#dev",
-    "build": "vp run tla#build",
-    "test": "bun run --cwd packages/tla-ts test && bun run --filter '@tla-ts/{conformance,lint-plugin}' test",
-    "publint": "vp run tla#publint",
-    "fmt": "bun fmt",
-    "lint": "bun lint",
-    "lint:changed": "bun packages/lint-plugin/scripts/lint-changed.ts",
-    "check": "bun fmt --check && bun lint --quiet",
-    "typecheck": "bun run --filter './packages/*' typecheck",
-    "changeset": "bun run build && changeset",
-    "version": "changeset version && bun install --lockfile-only",
-    "release": "changeset publish"
+    "prepare": "effect-tsgo patch --oxlint --no-typescript",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "proof": "turbo run proof"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^2.30.0",
-    "@shadcn/lint": "^0.2.5",
-    "@tla-ts/lint-plugin": "workspace:*",
-    "eslint-plugin-regexp": "^3.3.3",
-    "vite-plus": "1.11.0"
-  },
-  "overrides": {
-    "scheduler": "0.28.0"
-  },
-  "packageManager": "bun@1.5.0"
+    "@effect/tsgo": "catalog:",
+    "@systemfsoftware/effect-schema-recursion-budget": "^2.0.14",
+    "turbo": "catalog:"
+  }
 }
