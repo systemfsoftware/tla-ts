@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "This was a Java StackOverflowError. It was probably the result",
+ "trace": [],
+ "states": []
+}

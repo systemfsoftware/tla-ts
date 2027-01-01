@@ -1,0 +1,7 @@
+{
+ "verdict": "Passed",
+ "trace": [],
+ "states": [
+  "x = {(\"n1\" :> \"a\")}"
+ ]
+}

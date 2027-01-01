@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "In computing ENABLED, TLC encountered a temporal formula (SF).",
+ "trace": [],
+ "states": []
+}

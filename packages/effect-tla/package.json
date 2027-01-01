@@ -1,0 +1,46 @@
+{
+  "name": "@systemfsoftware/effect-tla",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Check TLA+ models from TypeScript, as an Effect program, without Java",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
+  "exports": {
+    ".": {
+      "@systemfsoftware/source": "./src/mod.ts",
+      "types": "./dist/mod.d.ts",
+      "default": "./dist/mod.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown -l warn",
+    "lint": "f=${OXLINT_FORMAT:-${AGENT:+agent}}; effect-tsgo oxlint . --format=${f:-default}",
+    "typecheck": "tsc -b",
+    "test": "vitest run --reporter=verbose"
+  },
+  "dependencies": {
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@systemfsoftware/effect-tla-search-core": "workspace:^",
+    "@systemfsoftware/oxlint-config-recommended": "11.0.0-beta.10",
+    "@systemfsoftware/tsconfig": "catalog:",
+    "@systemfsoftware/tsdown-config": "catalog:",
+    "@systemfsoftware/vitest": "catalog:",
+    "@systemfsoftware/vitest-config": "catalog:",
+    "@types/node": "catalog:",
+    "oxlint": "catalog:",
+    "oxlint-tsgolint": "catalog:",
+    "tsdown": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
+  }
+}
