@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "The spec is trivially false because No is false.",
+ "trace": [],
+ "states": []
+}

@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "The specification contains more than one conjunct of the form [][Next]_v,",
+ "trace": [],
+ "states": []
+}

@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "Successor state is not completely specified by action Next of the next-state relation. The following variable is not assigned: y.",
+ "trace": [],
+ "states": []
+}

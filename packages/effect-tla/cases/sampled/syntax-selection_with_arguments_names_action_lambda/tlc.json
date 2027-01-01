@@ -1,0 +1,11 @@
+{
+ "verdict": "Violated",
+ "trace": [
+  "x = 0",
+  "x = 5"
+ ],
+ "states": [
+  "x = 0",
+  "x = 5"
+ ]
+}

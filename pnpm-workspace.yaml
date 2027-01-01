@@ -1,0 +1,35 @@
+# The other folders in packages/ are the code this one replaces. Nothing here installs, builds or imports them.
+packages:
+  - packages/effect-tla
+  - packages/effect-tla-search-core
+
+allowBuilds:
+  esbuild: false
+
+catalog:
+  "@effect/tsgo": 0.70.0
+  "@systemfsoftware/oxlint-config-recommended": ^10.0.2
+  "@systemfsoftware/tsconfig": ^2.3.3
+  "@systemfsoftware/tsdown-config": ^0.2.5
+  "@systemfsoftware/vitest": ^4.7.0
+  "@systemfsoftware/vitest-config": ^0.3.2
+  "@types/node": ^26.6.12
+  effect: 4.2.1
+  oxlint: ~1.93.0
+  oxlint-tsgolint: 7.0.2007
+  tsdown: 0.23.13
+  turbo: 2.11.17
+  typescript: 7.1.2
+  vite: 8.4.6
+  vitest: 5.1.2
+
+# Three days (minutes); the same in every systemfsoftware repo, so producer and consumer gates agree.
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - effect
+  - "@effect/*"
+  - "@systemfsoftware/*"
+
+overrides:
+  "@effect/tsgo": "catalog:"
+  "@systemfsoftware/oxlint-plugin-test-discipline": 11.0.0-beta.8

@@ -1,0 +1,21 @@
+{
+ "verdict": "Violated",
+ "trace": [
+  "got = {} /\\ new = \"starting\" /\\ old = \"live\" /\\ sent = {}",
+  "got = {} /\\ new = \"starting\" /\\ old = \"stopped\" /\\ sent = {}",
+  "got = {} /\\ new = \"starting\" /\\ old = \"stopped\" /\\ sent = {j1}"
+ ],
+ "states": [
+  "got = {j1} /\\ new = \"live\" /\\ old = \"live\" /\\ sent = {j1}",
+  "got = {j1} /\\ new = \"starting\" /\\ old = \"live\" /\\ sent = {j1}",
+  "got = {j2} /\\ new = \"live\" /\\ old = \"live\" /\\ sent = {j2}",
+  "got = {j2} /\\ new = \"starting\" /\\ old = \"live\" /\\ sent = {j2}",
+  "got = {j3} /\\ new = \"live\" /\\ old = \"live\" /\\ sent = {j3}",
+  "got = {j3} /\\ new = \"starting\" /\\ old = \"live\" /\\ sent = {j3}",
+  "got = {} /\\ new = \"live\" /\\ old = \"live\" /\\ sent = {}",
+  "got = {} /\\ new = \"live\" /\\ old = \"stopped\" /\\ sent = {}",
+  "got = {} /\\ new = \"starting\" /\\ old = \"live\" /\\ sent = {}",
+  "got = {} /\\ new = \"starting\" /\\ old = \"stopped\" /\\ sent = {j1}",
+  "got = {} /\\ new = \"starting\" /\\ old = \"stopped\" /\\ sent = {}"
+ ]
+}

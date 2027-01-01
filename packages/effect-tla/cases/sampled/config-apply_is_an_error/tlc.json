@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "Evaluating assumption line 3, col 8 to line 3, col 15 of module apply_is_an_error failed.",
+ "trace": [],
+ "states": []
+}
