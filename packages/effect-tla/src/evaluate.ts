@@ -4,7 +4,10 @@ import type { Bind, Definition, Expr, Operator, Update } from './syntax.js'
 import { applied, equal, fault, indexIn, isSet, itemsOf, keyOf, limit, mapOf, ok, plain, sequenceOf, setOf, show, text, truth, tuple } from './value.js'
 import type { Fault, Order, Result, Text, Value } from './value.js'
 
-/** The last value of an expression, and the states it was read in. */
+/**
+ * The last value of an expression, and the states it was read in. Each memo belongs to one use of a parameter or one reading of
+ * a LET, whose names are fixed when it is made, so only the states can change its value.
+ */
 interface Memo {
   last: { readonly now: Partial; readonly next: Partial | undefined; readonly value: Value | Fault } | undefined
 }
@@ -195,7 +198,10 @@ const nameValue = (expr: Extract<Expr, { kind: 'Name' }>, setting: Setting): Val
     }
     case 'Written': {
       const found = { definition: meaning.definition, scope: meaning.group.scope, old: meaning.old }
-      return expr.args.length === 0 ? remembered(meaning.memo, setting, () => bodyValue(found, [], setting)) : bodyValue(found, expr.args, setting)
+      // A definition without parameters is a value of the place that writes it, and so is `@` in it. The names and the `@` of
+      // that place never change for this LET, so its value depends on the two states alone.
+      if (expr.args.length === 0) return remembered(meaning.memo, setting, () => bodyValue(found, [], { ...setting, near: meaning.old }))
+      return bodyValue(found, expr.args, setting)
     }
     case undefined:
       break
