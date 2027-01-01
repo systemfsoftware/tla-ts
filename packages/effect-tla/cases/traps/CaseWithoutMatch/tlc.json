@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "Attempted to evaluate a CASE with no conditions true.",
+ "trace": [],
+ "states": []
+}

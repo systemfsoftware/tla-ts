@@ -1,0 +1,13 @@
+{
+ "verdict": "Deadlocked",
+ "trace": [
+  "x = 0",
+  "x = 1",
+  "x = 2"
+ ],
+ "states": [
+  "x = 0",
+  "x = 1",
+  "x = 2"
+ ]
+}

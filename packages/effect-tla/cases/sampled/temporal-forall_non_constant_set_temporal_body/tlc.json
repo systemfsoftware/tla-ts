@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "TLC cannot handle the temporal formula line 6, col 9 to line 6, col 32 of module forall_non_constant_set_temporal_body:",
+ "trace": [],
+ "states": []
+}

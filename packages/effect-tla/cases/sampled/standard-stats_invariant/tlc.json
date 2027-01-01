@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "TLCGet(stats) was undefined.",
+ "trace": [],
+ "states": []
+}

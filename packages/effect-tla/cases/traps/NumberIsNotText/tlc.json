@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "Attempted to check equality of integer 1 with non-integer:",
+ "trace": [],
+ "states": []
+}

@@ -1,0 +1,10 @@
+{
+ "verdict": "Passed",
+ "trace": [],
+ "states": [
+  "held = 1 /\\ left = 0",
+  "held = 2 /\\ left = 1",
+  "held = 3 /\\ left = 2",
+  "held = Nil /\\ left = 3"
+ ]
+}

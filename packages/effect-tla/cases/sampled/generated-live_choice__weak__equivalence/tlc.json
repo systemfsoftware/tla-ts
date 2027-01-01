@@ -1,0 +1,6 @@
+{
+ "verdict": "Refused",
+ "error": "TLC cannot handle the temporal formula line 8, col 9 to line 8, col 31 of module live_choice__weak__equivalence",
+ "trace": [],
+ "states": []
+}
